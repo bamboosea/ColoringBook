@@ -1,0 +1,259 @@
+#root {
+  min-height: 100vh;
+}
+
+.page-shell {
+  width: min(1200px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 24px 0 48px;
+}
+
+.page-shell--home,
+.page-shell--detail {
+  display: grid;
+  gap: 24px;
+}
+
+.hero-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.9fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.hero-copy,
+.recent-task-board,
+.task-summary-card,
+.task-drawer,
+.task-panel,
+.empty-state {
+  position: relative;
+}
+
+.hero-copy {
+  padding: 28px;
+  border-radius: 32px;
+  border: 2px dashed rgba(139, 106, 73, 0.35);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.75), rgba(255, 243, 201, 0.65)),
+    rgba(255, 253, 248, 0.82);
+  box-shadow: var(--shadow);
+}
+
+.hero-copy h1 {
+  margin: 12px 0 8px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.hero-description {
+  margin: 0;
+  max-width: 32rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.new-task-box,
+.recent-task-card,
+.task-summary-card,
+.task-drawer,
+.copy-field-card,
+.page-asset-card,
+.task-panel,
+.export-checklist-card,
+.empty-state {
+  padding: 24px;
+}
+
+.new-task-box {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.new-task-box h2,
+.recent-task-card h3,
+.page-asset-card h3,
+.empty-state h2 {
+  margin: 0;
+}
+
+.new-task-box p,
+.recent-task-card p,
+.task-summary-card p,
+.task-panel p,
+.empty-state p {
+  margin: 0;
+}
+
+.recent-task-board,
+.task-panel-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.section-heading {
+  display: grid;
+  gap: 6px;
+}
+
+.section-heading p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.recent-task-grid,
+.page-library-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.recent-task-card,
+.page-asset-card {
+  display: grid;
+  gap: 12px;
+}
+
+.recent-task-card__meta,
+.page-asset-card__header,
+.task-summary-card__topline,
+.task-summary-card__facts,
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.recent-task-card__meta,
+.page-asset-card__header {
+  justify-content: space-between;
+}
+
+.recent-task-card__date,
+.recent-task-card__count,
+.page-asset-card__path,
+.task-summary-card__theme {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.task-summary-card {
+  display: grid;
+  gap: 16px;
+}
+
+.task-summary-card h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+}
+
+.task-summary-card__prompt {
+  max-width: 56rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.task-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.task-tabs__button {
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.82);
+  color: var(--ink);
+  padding: 10px 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.task-tabs__button[aria-selected="true"] {
+  background: var(--pink);
+  transform: rotate(-1deg);
+}
+
+.task-form,
+.field-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.field-stack span {
+  font-weight: 700;
+}
+
+.field-stack input,
+.field-stack textarea,
+.field-stack select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--ink);
+  padding: 12px 14px;
+}
+
+.checklist {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.copy-field-card,
+.export-checklist-card {
+  display: grid;
+  gap: 12px;
+}
+
+.empty-state {
+  display: grid;
+  gap: 10px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .hero-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    width: min(100vw - 20px, 1200px);
+    padding: 16px 0 36px;
+  }
+
+  .hero-copy,
+  .new-task-box,
+  .recent-task-card,
+  .task-summary-card,
+  .task-drawer,
+  .copy-field-card,
+  .page-asset-card,
+  .task-panel,
+  .export-checklist-card,
+  .empty-state {
+    padding: 18px;
+  }
+
+  .task-tabs {
+    gap: 8px;
+  }
+
+  .task-tabs__button,
+  .sticker-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .button-row {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

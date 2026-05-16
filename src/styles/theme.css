@@ -1,0 +1,123 @@
+:root {
+  --bg: #fff7ed;
+  --paper: #fffdf8;
+  --paper-2: #fff3c9;
+  --ink: #5f4225;
+  --muted: #8b6a49;
+  --yellow: #ffd968;
+  --pink: #ffc3d7;
+  --blue: #cae4ff;
+  --green: #d9f2cf;
+  --line: #ebd1ab;
+  --shadow: 0 18px 40px rgba(179, 130, 70, 0.14);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, #fffefb 0%, #fff8ef 32%, #ffefda 100%);
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.paper-card {
+  background: rgba(255, 253, 248, 0.92);
+  border: 2px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.sticker-button {
+  border: 0;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 700;
+  padding: 12px 18px;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.sticker-button:hover {
+  transform: translateY(-2px) rotate(-1deg);
+}
+
+.sticker-button:focus-visible,
+.task-tabs__button:focus-visible,
+.text-link:focus-visible,
+.field-stack input:focus-visible,
+.field-stack textarea:focus-visible,
+.field-stack select:focus-visible {
+  outline: 3px solid rgba(95, 66, 37, 0.2);
+  outline-offset: 2px;
+}
+
+.sticker-button--secondary {
+  background: var(--paper-2);
+}
+
+.status-sticker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 6px 12px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.status-sticker--sun {
+  background: var(--yellow);
+}
+
+.status-sticker--mint {
+  background: var(--green);
+}
+
+.status-sticker--sky {
+  background: var(--blue);
+}
+
+.status-sticker--peach {
+  background: var(--pink);
+}
+
+.section-title {
+  margin: 0;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.card-kicker,
+.eyebrow {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.text-link {
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.helper-text {
+  margin: 0;
+  color: var(--muted);
+}
